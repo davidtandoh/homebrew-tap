@@ -7,22 +7,22 @@ class Keel < Formula
   on_macos do
     on_arm do
       url "https://github.com/davidtandoh/keel/releases/download/v0.1.0/keel-v0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f34a85b5bdbb3c514591f0574dde24f6e58f17b3f53c8482ddf8d7301f79f557"
+      sha256 "4c24316b7fe1124bf78fa797de8d89315714d4ddbedef83f8ea60de3c85a0d87"
     end
     on_intel do
       url "https://github.com/davidtandoh/keel/releases/download/v0.1.0/keel-v0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "6dda474d2402c42160476bedbdb4970875838d0422e927937f97e0a4dff18142"
+      sha256 "66feb3b5c3bbe022cbde97642f7b3ac8d848b67a6294ae443fbd223dd1a54e68"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/davidtandoh/keel/releases/download/v0.1.0/keel-v0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "86e2997d74889c2d66257a9f5355913a06d6db61d4569da2d2705c5379ca0fc4"
+      sha256 "b1d3987e7bfd03c20e2ba4c00dc1e7c9323667ee21aec4ddc593639c0121e5a3"
     end
     on_intel do
       url "https://github.com/davidtandoh/keel/releases/download/v0.1.0/keel-v0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0be0f0547c30684e94f2c3f0446ff709cbacecdb399709e266f39feaaff22c46"
+      sha256 "245b70b52f75f7a31ce6627f0eea73269eef456385e7e7b6d1cb434457961446"
     end
   end
 
