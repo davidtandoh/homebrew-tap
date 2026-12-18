@@ -17,6 +17,6 @@ keel --version
 
 ## Related Repositories
 
-- [keel](https://github.com/davidtandoh/keel) — Core binary & Studio UI (`v0.1.0`)
-- [keel-pack](https://github.com/davidtandoh/keel-pack) — 18 starter skills, starter rules, and safety hooks
+- [keel](https://github.com/davidtandoh/keel) — Core binary & Studio UI (`v0.1.1`)
+- [keel-pack](https://github.com/davidtandoh/keel-pack) — 21 starter skills, starter rules, and safety hooks
 - [keel-adapters](https://github.com/davidtandoh/keel-adapters) — Pluggable recipes for Omnigent, T3 Code, Herdr, tmux/Rex, knowledge stores, and OTLP tracing
